@@ -37,3 +37,10 @@ def summarize(errors):
     d["last"] = errors[-1]
     d["rate"] = convergence_rate(errors)
     return d
+
+
+def normalize(values):
+    """Scale values into the unit interval."""
+    lo = min(values)
+    hi = max(values)
+    return [(v - lo) / (hi - lo) for v in values]
