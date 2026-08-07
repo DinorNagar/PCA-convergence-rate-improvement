@@ -279,3 +279,4 @@ if __name__ == '__main__':
 
     plt.show()
 # trigger a fresh review pass with the GitHub App integration wired
+# verify bot identity after MCP rebind
