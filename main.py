@@ -131,6 +131,17 @@ def vr_pca_better_k(X, m, eta, k):
     return error_vec
 
 
+def normalize_columns(X):
+    """Return a copy of X with every column scaled to unit norm."""
+    d, n = X.shape
+    result = np.zeros((d, n))
+    for i in range(n):
+        col_norm = np.sqrt(sum(X[j, i] ** 2 for j in range(d)))
+        for j in range(d):
+            result[j, i] = X[j, i] / col_norm
+    return result
+
+
 def create_graphs_for_mnist_dataset_k(k):
     (X_train, y_train), (X_test, y_test) = tf.keras.datasets.mnist.load_data()
     n = 60000
