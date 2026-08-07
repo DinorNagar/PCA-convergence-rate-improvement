@@ -53,3 +53,4 @@ tzdata==2024.1
 urllib3==2.2.1
 wrapt==1.14.1
 numpy
+scipy
