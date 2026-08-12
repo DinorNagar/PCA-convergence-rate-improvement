@@ -38,3 +38,4 @@ def running_mean(values):
         means.append(sum(values[: i + 1]) / (i + 1))
     return means
 # revision 1786562543
+# revision 1786562839
