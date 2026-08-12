@@ -38,7 +38,7 @@ def vr_pca_k(X, m, eta, k):
     d, n = X.shape
     X = X.astype(np.float64)
     w_t = np.random.rand(d, k) - 0.5
-    w_t = w_t / np.linalg.norm(w_t)
+    w_t = w_t / np.linalg.norm(w_t)  # anchor-probe
     w_t = w_t.astype(np.float64)
 
     error_vec = []
